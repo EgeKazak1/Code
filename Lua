@@ -81085,7 +81085,7 @@ moduleDefs.__wiring__ = function()
 		local tbl2 = {
 			[9446736086] = true,
 			[12170208464] = true,
-			[7742829673] = true,
+			[12167823344] = true,
 			[12170208464] = true
 		}
 		local wiringFlag7 = tbl2[LocalPlayer.UserId] == true
